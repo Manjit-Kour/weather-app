@@ -1,6 +1,9 @@
+# local secrets
 .env
 .env.*
 !.env.example
+
+# tooling
 .vercel
 node_modules/
 .DS_Store
