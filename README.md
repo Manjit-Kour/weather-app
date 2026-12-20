@@ -4,7 +4,7 @@
 
 Atmos is a single-page, map-first weather lookup. Search any city — or tap one of ten popular cities — and get the current conditions with a plain-English verdict on the map. No accounts, no forecasts, no clutter.
 
-**Live:** https://atmos-weather.vercel.app
+**Live:** https://atmos-weather-rho-navy.vercel.app
 
 ![Atmos Weather](https://img.shields.io/badge/WeatherAPI.com-live-34a853) ![Static](https://img.shields.io/badge/static-no%20build-15241b) ![Deploy](https://img.shields.io/badge/Vercel-production-000000)
 
